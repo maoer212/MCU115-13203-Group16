@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="get_weather">Get Weather</string>
+    <string name="current_weather">Current Weather</string>
+    <string name="ok">OK</string>
+    <string-array name="cities_array">
+        <item>Taipei</item>
+        <item>New Taipei</item>
+        <item>Taoyuan</item>
+        <item>Hsinchu</item>
+        <item>Miaoli</item>
+        <item>Taichung</item>
+        <item>Changhua</item>
+        <item>Nantou</item>
+        <item>Yunlin</item>
+        <item>Chiayi</item>
+        <item>Tainan</item>
+        <item>Kaohsiung</item>
+        <item>Pingtung</item>
+        <item>Yilan</item>
+        <item>Hualien</item>
+        <item>Taitung</item>
+        <item>Keelung</item>
+        <item>Penghu</item>
+        <item>Kinmen</item>
+        <item>Lianjiang</item>
+    </string-array>
+</resources>
